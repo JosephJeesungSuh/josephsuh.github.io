@@ -52,6 +52,55 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+    <tr onmouseout="toolcall_stop()" onmouseover="toolcall_start()" >
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <div class="one">
+          <div class="two" id='toolcall'><video  width=100% muted autoplay loop>
+          <source src="images/toolcall_sft.png" type="video/mp4">
+          Your browser does not support the video tag.
+          </video></div>
+          <img src='images/toolcall_sft.png' width=100%>
+        </div>
+        <script type="text/javascript">
+          function toolcall_start() {
+            document.getElementById('toolcall').style.opacity = "1";
+          }
+          function toolcall_stop() {
+            document.getElementById('toolcall').style.opacity = "0";
+          }
+          toolcall_stop()
+        </script>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <a href="https://arxiv.org/abs/2611.33648">
+          <span class="papertitle">Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL
+</span>
+        </a>
+        <br>
+        <a href="https://kaotty.github.io/">Kaiwen Hu</a>,
+        <a href="https://hyunin-lee.github.io/">Hyunin Lee</a>,
+        <strong>Joseph Suh</strong>,
+        <a href="https://serinachang5.github.io/">Serina Chang</a>,
+        <a>Shuai Shao</a>,
+        <a>Yong Zhang</a>,
+        <a>Namyong Park</a>,
+        <a>Xiaoqiang Luo</a>,
+        <a>Luke Simon</a>,
+        <a href="https://people.eecs.berkeley.edu/~sojoudi/">Somayeh Sojoudi</a>        
+        <br>
+        <em>Preprint</em>
+        <br>
+        <a href="https://arxiv.org/abs/2611.33648">arXiv</a>
+        /
+        <a href="https://github.com/kaotty/PRIOR">Code</a>
+        <p></p>
+        <p>
+          Whether a model keeps the tool use it learned in SFT once RL starts seems to depend on how much it reasons before each tool call,
+          and filtering SFT data toward trajectories with more pre-call reasoning improves post-RL accuracy and tool-use success.
+        </p>          
+      </td>
+    </tr>
+
     <tr onmouseout="signature_stop()" onmouseover="signature_start()" bgcolor="#ffffd0">
       <td style="padding:16px;width:20%;vertical-align:middle">
         <div class="one">
